@@ -34,6 +34,18 @@
   --rw-flaeche-dunkel: var(--rw-navy);
   --rw-band: var(--rw-salbei);
 
+  /* Diagramme (Mockup Büro-App raumwert+, freigegeben 28.12.2026) */
+  --rw-diagramm-1: var(--rw-navy);
+  --rw-diagramm-2: var(--rw-petrol);
+  --rw-diagramm-3: #8FB5B1;
+  --rw-diagramm-4: #8A8BB5;
+  --rw-warnung: #B4532A;              /* überfällig, fast aufgebraucht */
+  --rw-umsatz-ist: #257DE0;           /* Umsatzstufen, gleich wie im Budget-Cockpit */
+  --rw-umsatz-bestaetigt: #F47230;
+  --rw-umsatz-gesendet: #F2A600;      /* zugesagt, Vertrag noch offen */
+  --rw-umsatz-offeriert: #00B894;
+  --rw-umsatz-prognose: #C2C2C2;
+
   /* Pläne und Schnitte (Darstellungsregeln siehe docs/plaene.md) */
   --rw-plan-gebaeude: #7A7A7A;        /* eigenes Gebäude, mehrgeschossig */
   --rw-plan-gebaeude-tief: #A8A8A8;   /* tieferer Gebäudeteil */
